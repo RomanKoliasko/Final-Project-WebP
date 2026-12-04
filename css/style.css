@@ -66,13 +66,22 @@ body {
 
 .menu-container {
     width: var(--width-12col);
-    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 
+}
+
+.nav-logo {
+
+}
+
+.nav-logo svg {
+    height: 50px;
 }
 
 .menu-container ul {
     display: flex;
-    justify-content: flex-end;
     gap: 20px;
     
 }
