@@ -1,0 +1,43 @@
+html {
+    scrollbar-gutter: stable;
+}
+
+
+.navigation {
+    width: var(--width-full);
+    height: 135px;
+    background-color: var(--dark-green);
+    display: flex;
+    justify-content: center;
+}
+
+.menu-container {
+    width: 90%;
+    max-width: var(--width-12col);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo img{
+    width: auto;
+    height: 50px;
+    display: block;
+}
+
+.menu-container ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.menu-container a {
+    color: var(--cream);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    white-space: nowrap;
+}
+
+.menu-container a:hover {
+    color: var(--gold);
+}

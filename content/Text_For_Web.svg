@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 475.72 181.98">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-2, .cls-3 {
+        fill: #f6e4b4;
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-7 {
+        fill: none;
+      }
+
+      .cls-5 {
+        stroke-linecap: round;
+        stroke-width: 5px;
+      }
+
+      .cls-5, .cls-6, .cls-7 {
+        stroke: #f6e4b4;
+      }
+
+      .cls-3, .cls-7 {
+        font-family: Marcellus-Regular, Marcellus;
+        font-size: 85px;
+      }
+
+      .cls-6 {
+        stroke-width: 3px;
+      }
+
+      .cls-8 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-9 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-10 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-11 {
+        letter-spacing: 0em;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-4" width="475.72" height="170.13"/>
+    </clipPath>
+  </defs>
+  <g class="cls-10">
+    <text class="cls-7" transform="translate(98.85 82.8)"><tspan class="cls-1" x="0" y="0">R</tspan><tspan class="cls-9" x="48.6" y="0">OBI</tspan><tspan x="182.25" y="0">N</tspan></text>
+    <text class="cls-3" transform="translate(98.85 82.8)"><tspan class="cls-1" x="0" y="0">R</tspan><tspan class="cls-9" x="48.6" y="0">OBI</tspan><tspan x="182.25" y="0">N</tspan></text>
+    <text class="cls-7" transform="translate(144.66 158.2)"><tspan class="cls-8" x="0" y="0">HOO</tspan><tspan class="cls-11" x="193.75" y="0">D</tspan></text>
+    <text class="cls-3" transform="translate(144.66 158.2)"><tspan class="cls-8" x="0" y="0">HOO</tspan><tspan class="cls-11" x="193.75" y="0">D</tspan></text>
+    <path class="cls-6" d="M38.76,152.28c32.79-12.71,70.88-20.9,114.24-24.57"/>
+    <path class="cls-2" d="M118.56,131.11c-7.48,5.16-11.89,11.28-13.25,18.36,8.04-4.21,12.46-10.33,13.25-18.36M99.37,134.12c-9.67,4.92-15.65,12.08-17.94,21.5,10.21-5.74,16.19-12.91,17.94-21.5M80.91,138.04c-11.11,4.86-17.91,12.38-20.4,22.56,10.29-5.4,17.09-12.92,20.4-22.56M62.88,144.02c-9.97,3.55-16.81,10.01-20.54,19.37,10.65-3.69,17.49-10.15,20.54-19.37M109.22,132.56c-9.07-7.36-16.69-11.28-22.87-11.76,4.97,8.24,12.59,12.15,22.87,11.76M91.06,135.35c-11.7-9.66-20.8-13.8-27.3-12.42,6.48,8.63,15.58,12.77,27.3,12.42M72.3,140.41c-12.87-10.13-22.24-13.85-28.1-11.18,7.85,8.34,17.21,12.06,28.1,11.18M56.32,145.95c-11.75-8.22-20.49-10.65-26.21-7.29,6.39,6.5,15.12,8.94,26.21,7.29"/>
+    <line class="cls-5" x1="303.66" y1="90.52" x2="468.13" y2="68.31"/>
+  </g>
+  <polygon class="cls-2" points="295.09 91.74 303.87 85.75 302.35 90.65 304.87 94.94 295.09 91.74"/>
+  <path class="cls-2" d="M444.92,71.39l8.22,7.3,5.98-.9-7.89-7.35-6.31.95ZM453.22,70.14l8.22,7.3,5.98-.9-7.89-7.35-6.31.95ZM461.52,68.89l8.22,7.3,5.98-.9-7.89-7.35-6.31.95ZM451.13,60.21l-6.39,9.5,6.31-.95,6.06-9.45-5.98.9ZM459.43,58.96l-6.39,9.5,6.31-.95,6.06-9.45-5.98.9ZM467.73,57.71l-6.39,9.5,6.31-.95,6.06-9.45-5.98.9Z"/>
+</svg>

@@ -45,6 +45,8 @@ body {
     grid-template-rows: auto;
     /*gap: var(--grid-gap);*/
     width: var(--width-full);
+    
+    
 }
 
 .navigation {
@@ -72,12 +74,10 @@ body {
 
 }
 
-.nav-logo {
-
-}
-
-.nav-logo svg {
+.nav-logo img{
     height: 50px;
+    width: auto;
+    display: block;
 }
 
 .menu-container ul {
@@ -204,9 +204,8 @@ body {
     width: var(--width-12col);
     display: flex;
     height: 130px;
-    justify-content:space-between;
+    justify-content: space-between;
 }
-
 
 .date-info {
     display: flex;
@@ -610,6 +609,11 @@ body {
 .footer {
     display: flex;
     justify-content: center;
+    min-width: 0;
 }
 
 
+.footer img {
+    width: 150px;
+    height: auto;
+}
