@@ -3,6 +3,8 @@ html {
 }
 
 
+/*NAVBAR*/
+
 .navigation {
     width: var(--width-full);
     height: 135px;
@@ -40,4 +42,169 @@ html {
 
 .menu-container a:hover {
     color: var(--gold);
+}
+
+
+
+
+
+/*About US HERO */
+
+.about-hero{
+    background-color: var(--cream);
+    padding: 215px 20px 80px;
+    border-bottom: 10px solid var(--gold);
+}
+
+
+.about-container {
+    width: var(--width-full);
+    max-width: var(--width-12col);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--grid-gap);
+    align-items: end;
+}
+
+
+.about-text {
+    grid-column: 1 / span 6;
+    color: var(--dark-green);
+}
+
+.about-label {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+
+.about-text h1 {
+    font-family: "Marcellus", serif;
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+}
+
+
+.about-image {
+    grid-column: 8 / span 5;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+}
+
+
+
+
+
+
+/* OUR MISSION */
+
+.mission-section {
+    background-color: var(--dark-green);
+    color: var(--cream);
+    padding: 70px 20px;
+    
+}
+
+.mission-container {
+    width: var(--width-full);
+    max-width: var(--width-12col);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--grid-gap);
+}
+
+.mission-text-left {
+    grid-column: 1 / span 5;
+    
+}
+
+.mission-text-right {
+    grid-column: 8 / span 5;
+}
+
+.mission-container h2 {
+    font-family: "Marcellus", serif;
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.mission-container p {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.mission-line {
+    grid-column: 6 / span 2;
+    width: 2px;
+    background-color: var(--gold);
+    justify-self: center;
+}
+
+
+
+
+/*WHAT WE DO SECTION*/
+
+
+
+.activities-section{
+    background-color: var(--cream);
+    padding: 60px 20px 70px;
+    color: var(--dark-green);
+}
+
+.activities-container{
+    width: var(--width-full);
+    max-width: var(--width-12col);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--grid-gap);
+}
+
+.activities-container h2 {
+    grid-column: 1 / span 12;
+    font-family: "Marcellus", serif;
+    font-size: 45px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.activity-card {
+    grid-column: span 3;
+    border: 2px solid var(--dark-green);
+    border-radius: 15px;
+    padding: 25px 20px 60px;
+    text-align: center;
+}
+
+.activity-card img {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 20px;
+}
+
+.activity-card h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.activity-card p {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
 }
