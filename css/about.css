@@ -283,3 +283,143 @@ html {
     color: var(--cream);
     transition: 0.3s;
 }
+
+
+
+
+    /*FOOTER*/
+
+
+
+    .about-footer-section {
+    background-color: var(--dark-green);
+    color: var(--cream);
+    padding: 30px 20px;
+    font-family: "Inter", sans-serif;
+    height: auto;
+
+}
+
+
+
+.about-footer {
+    width: var(--width-full);
+    max-width: var(--width-12col);
+    margin: 0 auto;
+    display: block;
+}
+
+
+.footer-row {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--grid-gap);
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--cream);
+}
+
+.footer-row:last-child {
+    border-bottom: none;
+}
+
+
+
+/* Social media and navigation */
+
+.footer-social {
+    grid-column: 1 / span 4;
+}
+
+.footer-links {
+    grid-column: 11 / span 2;
+}
+
+.footer-social,
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.about-footer a {
+    color: var(--cream);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.about-footer a:hover {
+    color: var(--gold);
+}
+
+.footer-social a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-social img {
+    width: 24px;
+    height: 24px;
+}
+
+
+
+
+/* Performance information */
+
+.footer-information {
+    grid-column: 1 / span 6;
+    line-height: 1.8;
+}
+
+.footer-label {
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+.footer-venue {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+
+
+
+/* Tickets button */
+
+.about-footer .footer-button {
+    grid-column: 11 / span 2;
+    background-color: var(--gold);
+    color: var(--dark-green);
+    padding: 15px;
+    border: 1px solid var(--dark-green);
+    border-radius: 15px;
+    text-align: center;
+    font-weight: 500;
+    box-shadow: 2px 3px 4px #00000040;
+}
+
+.about-footer .footer-button:hover {
+    background-color: var(--cream);
+    color: var(--dark-green);
+}
+
+
+
+
+/* Copyright and logo */
+
+.footer-copyright {
+    grid-column: 1 / span 6;
+    font-size: 14px;
+}
+
+.footer-logo {
+    grid-column: 11 / span 2;
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    justify-self: end;
+}
