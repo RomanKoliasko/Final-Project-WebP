@@ -1,0 +1,232 @@
+/* =========================================
+   story.css - styles for the Story page only
+   (colors, navigation, fonts and shared styles live in style.css)
+   ========================================= */
+
+   /* ------- HERO -------- */
+   .story-hero {
+    background-color: var(--dark-green);
+    color: var(--cream);
+    padding: 12rem 1.5rem 3rem;
+    border-bottom: 4px solid var(--gold);
+   }
+
+   .story-hero .eyebrow {
+    color: var(--cream);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 0 0 0.5rem;
+   }
+
+   .story-hero h1 {
+    color: var(--cream);
+    font-family: "Marcellus", serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 400;
+    margin: 0 0 0.75rem;
+   }
+
+   .story-hero-text {
+    font-size: 0.9rem;
+    font-weight: 300;
+    max-width: 45ch;
+    margin: 0;
+   }
+
+   /* ---------THE STORY -------- */
+   .story-section {
+    background-color: var(--cream);
+    color: var(--dark-green);
+    padding-top: 4.5rem;
+    padding-bottom: 3rem;
+   }
+
+   .story-section > h2 {
+    font-family: "Marcellus", serif;
+    font-size: clamp(1.80rem, 4.5vw, 3rem);
+    font-weight: 400;
+    margin: 0 0 1.5rem;
+   }
+
+   /* Text on the left, "What to expect" box on the right */
+   .story-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+   }
+   
+   .story-text p {
+    font-size: 0.90rem;
+    line-height: 1.5;
+    margin: 0 0 1rem;
+   }
+
+   /* --------- What to expect box --------- */
+   .expect-box {
+    background-color: var(--light-green);
+    color: var(--dark-green);
+    padding: 2.5rem;
+    border-radius: 8px;
+    align-self: start;      /* keep the box from streching go the text height */
+   }
+
+   .expect-box h2 {
+    font-family: "Marcellus", serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin: 0 0 1.5rem;
+   }
+
+   .expect-box dt {
+    font-weight: 700;
+    font-size: 1.1rem;
+   }
+
+   .expect-box dd {
+    margin: 0 0 1.25rem;
+    font-size: 1rem;
+    font-weight: 300;
+   }
+
+   /* Center the content like the other pages */
+   .story-hero,
+   .story-section,
+   .characters-section {
+    padding-left: max(1.5rem, calc((100% - var(--width-12col)) /2));
+    padding-right: max(1.5rem, calc((100% - var(--width-12col)) /2));
+   }
+
+
+   /* ---------- CHARACTERS --------- */
+   .characters-section {
+    background-color: var(--light-green);
+    color: var(--dark-green);
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+   }
+
+   .characters-section > h2 {
+    font-family: "Marcellus", serif;
+    font-size: clamp(1.80rem, 4.5vw, 3rem);
+    font-weight: 400;
+    margin: 0 0 2rem;
+   }
+
+   .characters-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    list-style: none;   /* removes the bullet points */
+   }
+
+   .characters-card {
+    background-color: var(--cream);
+    border-radius: 8px;
+    padding: 1.5rem 1rem;
+    height: 100%;      /* all cards get the same height */
+    text-align: center;
+   }
+
+   .characters-card img {
+    display: block;
+    width: 100%;
+    max-width: 160px;
+    height: 170px;
+    object-fit: contain;
+    margin: 0 auto 1rem;
+   }
+
+   .characters-card h3 {
+    font-family: "Marcellus", serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin: 0 0 0.5rem;
+   }
+
+   .characters-card p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+   }
+
+   /* Maid Marian's image is cropped tighter, so scale it down a little */
+   .characters-grid li:nth-child(2) img {
+    transform: scale(0.9);
+   }
+
+
+   /* ------- FOOTER --------- */
+   .footer-second-button .get-tickets {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    width: 130px;
+    height: 50px;
+    background-color: var(--gold);
+    border: 1px solid var(--dark-green);
+    border-radius: 15px;
+   }
+
+   /* Keyboard users can see which element is focused */
+   .footer a:focus-visible,
+   .footer button:focus-visible {
+    outline: 2px solid var(--cream);
+    outline-offset: 3px;
+   }
+
+
+   /* ---------- MOBILE / TABLET ----------- */
+
+   /* Tablet */
+   @media (max-width: 900px) {
+    .story-layout {
+        grid-template-columns: 1fr; 
+        gap: 2rem;
+    }
+
+    .characters-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+   }
+
+   /* Phone */
+   @media (max-width: 600px) {
+    .story-hero {
+        padding-top: 11rem;
+        padding-bottom: 2rem;
+    }
+
+    .story-section {
+        padding-top: 3rem;
+        padding-bottom: 2rem;
+    }
+
+    .characters-section {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .expect-box {
+        padding: 1.5rem;
+    }
+
+    .characters-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .characters-card img {
+        height: 170px;
+    }
+   }
+
+ 
+
+
+
+
+

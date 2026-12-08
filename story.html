@@ -3,10 +3,204 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Story &amp; Characters | Robin Hood Theatre | E.A.T. Skarntyden</title>
+    <meta name="description" content="Discover the story of Robin Hood in Sherwood Forest and meet Robin, Maid Marian, Little John and the Sheriff. A one-hour family play at Musikhuset Esbjerg.">
+ 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Marcellus&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/story.css">
 </head>
 <body>
+
+    <div class="container">
+
+         <!-- Navigation -->
+        <header> 
+            <nav class="navigation" aria-label="Main navigation">
+                <div class="menu-container">
+
+                    <div class="nav-logo">
+                        <a href="index.html">
+                            <img src="content/Text_For_Web.svg" alt="Robin Hood - go to home page">
+                        </a>
+                    </div>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="story.html" aria-current="page">Story</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+
+                </div>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- Story Hero -->
+
+            <section class="story-hero" aria-labelledby="story-title">
+                <p class="eyebrow">The Story</p>
+                <h1 id="story-title">Story &amp; characters</h1>
+                <p class="story-hero-text">What happens in Sherwood Forest, and who you will meet along the way.</p>
+            </section>
+
+            <section class="story-section" aria-labelledby="the-story-title">
+                <h2 id="the-story-title">The Story</h2>
+
+                <div class="story-layout">
+
+                    <article class="story-text">
+                        <p>The story takes place in Nottingham, during a time when the people are suffering from heavy taxes. King Richard is away, and Nottingham is ruled by the cruel Sheriff. The Sheriff constantly collects more money from the people and becomes richer, while the villagers become poorer.</p>
+                        <p>Robin Hood is a brave and kind young man who fights against this injustice. He lives in Sherwood Forest with his friends. Together, they take money and food from the rich and give it to people in need.</p>
+                        <p>One day, the Sheriff makes a plan to capture Robin Hood. He organises an archery competition, hoping to trap Robin and catch him. Robin knows it is dangerous, but he decides to take part in the competition. During the competition, Robin Hood overcomes the Sheriff's tricks, gains the support of the people and exposes the Sheriff's injustice. The villagers stand together and fight against the Sheriff's oppression.</p>
+                        <p>In the end, justice wins, the people become free from the Sheriff's oppression, and Robin Hood is remembered as a hero.</p>
+                    </article>
+
+                    <aside class="expect-box" aria-labelledby="expect-title">
+                        <h2 id="expect-title">What to expect</h2>
+                        <dl>
+                            <dt>Running time</dt>
+                            <dd>One hour</dd>
+
+                            <dt>Age guidance</dt>
+                            <dd>Suitable for families and children</dd>
+
+                            <dt>Scary moments</dt>
+                            <dd>Some action scenes, sword fights and villainous characters</dd>
+
+                            <dt>Interval</dt>
+                            <dd>No</dd>
+                        </dl>
+                    </aside>
+
+                </div>
+            </section>
+
+            <!-- Characters -->
+             <section class="characters-section" aria-labelledby="characters-title">
+                <h2 id="characters-title">Meet the Merry Men</h2>
+
+                <ul class="characters-grid">
+
+                    <li>
+                        <article class="characters-card">
+                            <img src="content/robin-hood.png" width="200" height="200" loading="lazy"
+                                 alt="Illustration of Robin Hood, a young archer in a green hood with a bow.">
+                            <h3>Robin Hood</h3>
+                            <p>The brave hero who fights for justice and helps the poor.</p>     
+                        </article>
+                    </li>
+
+                    <li>
+                        <article class="characters-card">
+                            <img src="content/maid-marian.png" width="200" height="200" loading="lazy"
+                                 alt="Illustration of Maid Marian, a woman with long brown hair in a green dress">
+                            <h3>Maid Marian</h3>
+                            <p>Clever and brave, she stands up for what is right.</p>     
+                        </article>
+                    </li>
+
+                    <li>
+                        <article class="characters-card">
+                            <img src="content/little-john.png" width="200" height="200" loading="lazy"
+                                 alt="Illustration of Little John, a strong bearded man in a green tunic">
+                            <h3>Little John</h3>
+                            <p>Robin's loyal friend, known for his strength and humour.</p>     
+                        </article>
+                    </li>
+
+                    <li>
+                        <article class="characters-card">
+                            <img src="content/the-sheriff.png" width="200" height="200" loading="lazy"
+                                 alt="Illustration of the Sheriff of Nottingham, a bearded man with a golden crown and red cloak">
+                            <h3>The Sheriff</h3>
+                            <p>The greedy ruler who tries to capture Robin Hood.</p>
+                        </article>
+                    </li>
+                </ul>
+             </section>
+
+
+        </main>
+
+
+        <!-- FOOTER -->
+         <footer class="footer-section">
+
+            <div class="footer">
+
+                <div class="footer-first">
+
+                    <nav class="footer-first-left" aria-label="Social media">
+
+                        <div class="footer-first-left-instagram">
+                            <span class="instagram-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                     <path fill="#c59246" fill-rule="evenodd" d="M7.465 1.066C8.638 1.012 9.012 1 12 1s3.362.013 4.534.066s1.972.24 2.672.511c.733.277 1.398.71 1.948 1.27c.56.549.992 1.213 1.268 1.947c.272.7.458 1.5.512 2.67C22.988 8.639 23 9.013 23 12s-.013 3.362-.066 4.535c-.053 1.17-.24 1.97-.512 2.67a5.4 5.4 0 0 1-1.268 1.949c-.55.56-1.215.992-1.948 1.268c-.7.272-1.5.458-2.67.512c-1.174.054-1.548.066-4.536.066s-3.362-.013-4.535-.066c-1.17-.053-1.97-.24-2.67-.512a5.4 5.4 0 0 1-1.949-1.268a5.4 5.4 0 0 1-1.269-1.948c-.271-.7-.457-1.5-.511-2.67C1.012 15.361 1 14.987 1 12s.013-3.362.066-4.534s.24-1.972.511-2.672a5.4 5.4 0 0 1 1.27-1.948a5.4 5.4 0 0 1 1.947-1.269c.7-.271 1.5-.457 2.67-.511m8.98 1.98c-1.16-.053-1.508-.064-4.445-.064s-3.285.011-4.445.064c-1.073.049-1.655.228-2.043.379c-.513.2-.88.437-1.265.822a3.4 3.4 0 0 0-.822 1.265c-.151.388-.33.97-.379 2.043c-.053 1.16-.064 1.508-.064 4.445s.011 3.285.064 4.445c.049 1.073.228 1.655.379 2.043c.176.477.457.91.822 1.265c.355.365.788.646 1.265.822c.388.151.97.33 2.043.379c1.16.053 1.507.064 4.445.064s3.285-.011 4.445-.064c1.073-.049 1.655-.228 2.043-.379c.513-.2.88-.437 1.265-.822c.365-.355.646-.788.822-1.265c.151-.388.33-.97.379-2.043c.053-1.16.064-1.508.064-4.445s-.011-3.285-.064-4.445c-.049-1.073-.228-1.655-.379-2.043c-.2-.513-.437-.88-.822-1.265a3.4 3.4 0 0 0-1.265-.822c-.388-.151-.97-.33-2.043-.379m-5.85 12.345a3.669 3.669 0 0 0 4-5.986a3.67 3.67 0 1 0-4 5.986M8.002 8.002a5.654 5.654 0 1 1 7.996 7.996a5.654 5.654 0 0 1-7.996-7.996m10.906-.814a1.337 1.337 0 1 0-1.89-1.89a1.337 1.337 0 0 0 1.89 1.89" clip-rule="evenodd" />
+                                </svg>
+                            </span>
+                            <a href="https://www.instagram.com/eatskarntyden/">Instagram</a>
+                        </div>
+
+                        <div class="footer-first-left-facebook">
+                            <span class="facebook-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false">
+                                    <path d="M0 0h1024v1024H0z" fill="none" />
+                                     <path fill="#c59246" d="M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32m-32 736H663.9V602.2h104l15.6-120.7H663.9v-77.1c0-35 9.7-58.8 59.8-58.8h63.9v-108c-11.1-1.5-49-4.8-93.2-4.8c-92.2 0-155.3 56.3-155.3 159.6v89H434.9v120.7h104.3V848H176V176h672z" />
+                                </svg>
+                            </span>
+                            <a href="https://www.facebook.com/skarntyden/?locale=da_DK">Facebook</a>
+                        </div>
+
+                        <div class="footer-first-left-website">
+                            <span class="website-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                                    <path d="M0 0h20v20H0z" fill="none" />
+                                    <path fill="#c59246" d="M9 0a9 9 0 1 0 0 18A9 9 0 0 0 9 0M1.11 9.68h2.51c.04.91.167 1.814.38 2.7H1.84a7.9 7.9 0 0 1-.73-2.7m8.57-5.4V1.19a4.13 4.13 0 0 1 2.22 2q.308.521.54 1.08zm3.22 1.35c.232.883.37 1.788.41 2.7H9.68v-2.7zM8.32 1.19v3.09H5.56A8.5 8.5 0 0 1 6.1 3.2a4.13 4.13 0 0 1 2.22-2.01m0 4.44v2.7H4.7c.04-.912.178-1.817.41-2.7zm-4.7 2.69H1.11a7.9 7.9 0 0 1 .73-2.7H4a14 14 0 0 0-.38 2.7M4.7 9.68h3.62v2.7H5.11a13 13 0 0 1-.41-2.7m3.63 4v3.09a4.13 4.13 0 0 1-2.22-2a8.5 8.5 0 0 1-.54-1.08zm1.35 3.09v-3.04h2.76a8.5 8.5 0 0 1-.54 1.08a4.13 4.13 0 0 1-2.22 2zm0-4.44v-2.7h3.62a13 13 0 0 1-.41 2.7zm4.71-2.7h2.51a7.9 7.9 0 0 1-.73 2.7H14c.21-.87.337-1.757.38-2.65zm0-1.35A14 14 0 0 0 14 5.63h2.16c.403.85.65 1.764.73 2.7zm1-4H13.6a8.9 8.9 0 0 0-1.39-2.52a8 8 0 0 1 3.14 2.52zm-9.6-2.52A8.9 8.9 0 0 0 4.4 4.28H2.65a8 8 0 0 1 3.14-2.52m-3.15 12H4.4a8.9 8.9 0 0 0 1.39 2.52a8 8 0 0 1-3.14-2.55zm9.56 2.52a8.9 8.9 0 0 0 1.39-2.52h1.76a8 8 0 0 1-3.14 2.48z" />
+                                 </svg>
+                            </span>
+                            <a href="https://eatskarntyden.dk/">Website</a>
+                        </div>
+
+                    </nav>
+
+                    <nav class="footer-first-right" aria-label="Footer navigation">
+                        <a href="index.html">Home</a>
+                        <a href="story.html" aria-current="page">Story</a>
+                        <a href="about.html">About Us</a>
+                    </nav>
+
+                </div>
+
+                <!-- Second footer part -->
+                 <div class="footer-second">
+
+                    <div class="footer-second-left">
+                        <p class="footer-second-left-title">Visit the Performance</p>
+                        <p class="footer-second-left-subtitle">Musikhuset Esbjerg</p>
+                        <p class="footer-second-left-subtitle-two">Winter Holiday 2027</p>
+                    </div>
+
+                    <div class="footer-second-button">
+                        <a class="get-tickets" href="https://mhe.dk/">Get tickets</a>
+                    </div>
+
+                 </div>
+
+                 <!-- Last footer part -->
+                  <div class="footer-third">
+                    <p class="footer-third-text">2027 Robin Hood - Student Project</p>
+                    <img src="content/company-logo.png" alt="E.A.T. Skarntyden logo">
+                  </div>
+
+            </div>
+         </footer>
+    </div>
     
 </body>
 </html>
