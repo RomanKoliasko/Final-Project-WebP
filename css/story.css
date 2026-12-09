@@ -7,29 +7,30 @@
    .story-hero {
     background-color: var(--dark-green);
     color: var(--cream);
-    padding: 12rem 1.5rem 3rem;
+    padding: 192px 24px 48px;
     border-bottom: 4px solid var(--gold);
    }
 
    .story-hero .eyebrow {
     color: var(--cream);
-    font-size: 0.75rem;
+    font-size: 24px;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    margin: 0 0 0.5rem;
+    margin: 0 0 20px;
    }
 
    .story-hero h1 {
     color: var(--cream);
     font-family: "Marcellus", serif;
-    font-size: clamp(2rem, 5vw, 3rem);
+    font-size: clamp(40px, 6vw, 60px);
     font-weight: 400;
-    margin: 0 0 0.75rem;
+    line-height: 1.2;
+    margin: 0 0 24px;
    }
 
    .story-hero-text {
-    font-size: 0.9rem;
-    font-weight: 300;
+    font-size: 24px;
+    font-weight: 400;
     max-width: 45ch;
     margin: 0;
    }
@@ -38,54 +39,54 @@
    .story-section {
     background-color: var(--cream);
     color: var(--dark-green);
-    padding-top: 4.5rem;
-    padding-bottom: 3rem;
+    padding-top: 72px;
+    padding-bottom: 48px;
    }
 
    .story-section > h2 {
     font-family: "Marcellus", serif;
-    font-size: clamp(1.80rem, 4.5vw, 3rem);
+    font-size: clamp(32px, 4vw, 40px);
     font-weight: 400;
-    margin: 0 0 1.5rem;
+    margin: 0 0 24px;
    }
 
    /* Text on the left, "What to expect" box on the right */
    .story-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 3rem;
+    gap: 48px;
    }
    
    .story-text p {
-    font-size: 0.90rem;
-    line-height: 1.5;
-    margin: 0 0 1rem;
+    font-size: 20px;
+    line-height: 1.7;
+    margin: 0 0 16px;
    }
 
    /* --------- What to expect box --------- */
    .expect-box {
     background-color: var(--light-green);
     color: var(--dark-green);
-    padding: 2.5rem;
+    padding: 40px;
     border-radius: 8px;
     align-self: start;      /* keep the box from streching go the text height */
    }
 
    .expect-box h2 {
     font-family: "Marcellus", serif;
-    font-size: 1.6rem;
+    font-size: 32px;
     font-weight: 400;
-    margin: 0 0 1.5rem;
+    margin: 0 0 24px;
    }
 
    .expect-box dt {
     font-weight: 700;
-    font-size: 1.1rem;
+    font-size: 22px;
    }
 
    .expect-box dd {
-    margin: 0 0 1.25rem;
-    font-size: 1rem;
+    margin: 0 0 20px;
+    font-size: 18px;
     font-weight: 300;
    }
 
@@ -93,8 +94,8 @@
    .story-hero,
    .story-section,
    .characters-section {
-    padding-left: max(1.5rem, calc((100% - var(--width-12col)) /2));
-    padding-right: max(1.5rem, calc((100% - var(--width-12col)) /2));
+    padding-left: max(24px, calc((100% - var(--width-12col)) /2));
+    padding-right: max(24px, calc((100% - var(--width-12col)) /2));
    }
 
 
@@ -102,28 +103,28 @@
    .characters-section {
     background-color: var(--light-green);
     color: var(--dark-green);
-    padding-top: 3rem;
-    padding-bottom: 3rem;
+    padding-top: 48px;
+    padding-bottom: 48px;
    }
 
    .characters-section > h2 {
     font-family: "Marcellus", serif;
-    font-size: clamp(1.80rem, 4.5vw, 3rem);
+    font-size: clamp(32px, 4vw, 40px);
     font-weight: 400;
-    margin: 0 0 2rem;
+    margin: 0 0 32px;
    }
 
    .characters-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 1.5rem;
+    gap: 24px;
     list-style: none;   /* removes the bullet points */
    }
 
    .characters-card {
     background-color: var(--cream);
     border-radius: 8px;
-    padding: 1.5rem 1rem;
+    padding: 24px 16px;
     height: 100%;      /* all cards get the same height */
     text-align: center;
    }
@@ -134,18 +135,18 @@
     max-width: 160px;
     height: 170px;
     object-fit: contain;
-    margin: 0 auto 1rem;
+    margin: 0 auto 16px;
    }
 
    .characters-card h3 {
     font-family: "Marcellus", serif;
-    font-size: 1.4rem;
+    font-size: 26px;
     font-weight: 400;
-    margin: 0 0 0.5rem;
+    margin: 0 0 8px;
    }
 
    .characters-card p {
-    font-size: 0.9rem;
+    font-size: 18px;
     line-height: 1.4;
    }
 
@@ -182,7 +183,7 @@
    @media (max-width: 900px) {
     .story-layout {
         grid-template-columns: 1fr; 
-        gap: 2rem;
+        gap: 32px;
     }
 
     .characters-grid {
@@ -201,28 +202,35 @@
     .story-hero, 
     .story-section, 
     .characters-section {
-        padding-left: 10px;
-        padding-right: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
     }
 
 
     .story-hero {
-        padding-top: 11rem;
-        padding-bottom: 2rem;
+        padding-top: 176px;
+        padding-bottom: 32px;
     }
 
+    /* Font size same as the About page on phones */
+    .stroy-hero h1 { font-size: 40px; }
+    .story-hero-text { font-size: 18px; }
+    .story-section > h2,
+    .characters-section > h2 { font-size: 32px; }
+    .story-text p { font-size: 18px; }
+
     .story-section {
-        padding-top: 3rem;
-        padding-bottom: 2rem;
+        padding-top: 48px;
+        padding-bottom: 32px;
     }
 
     .characters-section {
-        padding-top: 2.5rem;
-        padding-bottom: 2.5rem;
+        padding-top: 40px;
+        padding-bottom: 40px;
     }
 
     .expect-box {
-        padding: 1.5rem;
+        padding: 24px;
     }
 
     .characters-grid {
