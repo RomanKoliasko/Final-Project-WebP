@@ -196,6 +196,16 @@
 
    /* Phone */
    @media (max-width: 600px) {
+
+    /* Same side space as the other pages */
+    .story-hero, 
+    .story-section, 
+    .characters-section {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+
     .story-hero {
         padding-top: 11rem;
         padding-bottom: 2rem;
