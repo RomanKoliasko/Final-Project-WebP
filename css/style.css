@@ -644,7 +644,7 @@ body {
     grid-row: 1;
     margin-top: 30px;
     border-bottom: 1px solid var(--cream);
-    height: 100px;
+    height: 140px;
 }
 
 .footer-first-left {
@@ -652,7 +652,7 @@ body {
     flex-direction: column;
     grid-column: 1 / span 2;
     grid-row: 1;
-    line-height: 30px;
+    line-height: 40px;
 }
 
 .footer-first-left-instagram {
@@ -670,7 +670,7 @@ body {
     color: var(--cream);
     font-size: 18px;
     padding-left: 5px;
-    font-weight: 200;
+    font-weight: 400;
     transition: 0.3s;
     
 }
@@ -700,7 +700,7 @@ body {
     color: var(--cream);
     font-size: 18px;
     padding-left: 5px;
-    font-weight: 200;
+    font-weight: 400;
     transition: 0.3s;
     
 }
@@ -730,7 +730,7 @@ body {
     color: var(--cream);
     font-size: 18px;
     padding-left: 5px;
-    font-weight: 200;
+    font-weight: 400;
     transition: 0.3s;
     
 }
@@ -751,7 +751,7 @@ body {
     flex-direction: column;
     grid-column: 12;
     grid-row: 1;
-    line-height: 30px;
+    line-height: 40px;
     
 }
 
@@ -761,7 +761,7 @@ body {
     font-family: "Inter", sans-serif;
     color: var(--cream);
     font-size: 18px;
-    font-weight: 200;
+    font-weight: 400;
     transition: 0.3s;
 }
 
@@ -777,7 +777,8 @@ body {
     width: var(--width-12col);
     grid-row: 2;
     border-bottom: 1px solid var(--cream);
-    height: 100px;
+    height: 120px;
+    padding-top: 20px;
 }
 
 .footer-second-left {
@@ -790,21 +791,21 @@ body {
     font-family: "Inter", sans-serif;
     color: var(--gold);
     text-transform: uppercase;
-    font-weight: 400;
+    font-weight: 600;
     font-size: 18px;
 }
 
 .footer-second-left-subtitle {
     font-family: "Inter", sans-serif;
     color: var(--cream);
-    font-weight: 400;
+    font-weight: 600;
     font-size: 18px;
 }
 
 .footer-second-left-subtitle-two {
     font-family: "Inter", sans-serif;
     color: var(--cream);
-    font-weight: 200;
+    font-weight: 400;
     
 }
 
@@ -851,7 +852,7 @@ body {
     grid-column: 1 / span 4;
     font-family: "Inter", sans-serif;
     color: var(--cream);
-    font-weight: 200;
+    font-weight: 400;
     padding-top: 15px;
     
 }
