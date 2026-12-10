@@ -94,16 +94,13 @@ body {
     color: var(--cream);
     text-decoration: none;
     padding: 0;
-    border-bottom: 1px solid var(--cream);
     transition: 0.3s;
 }
 
-/* .menu-container li:last-child a {
-    border: none;
-}*/
 
 .menu-container a:hover {
     color: var(--gold);
+    border-bottom: 1px solid var(--cream);
     border-bottom-color: var(--gold);
 }
 
@@ -133,6 +130,7 @@ body {
     grid-template-rows:min-content;
     gap: var(--grid-gap);
     width: var(--width-12col);
+    
 }
 
 .hero-title  {
@@ -140,9 +138,9 @@ body {
     grid-row: 1;
     font-family: "Marcellus", serif;
     color: var(--dark-green);
-    font-size: 70px;
+    font-size: 60px;
     font-weight: 600;
-    padding-top: 20px;
+    padding-top: 50px;
 
 }
 
@@ -194,7 +192,7 @@ body {
     grid-column: 7 / span 6;
     grid-row: 1 / span 2;
     position:relative;
-    
+    padding-top: 50px;
 }
 
 .hero-video video {
@@ -654,7 +652,7 @@ body {
     flex-direction: column;
     grid-column: 1 / span 2;
     grid-row: 1;
-    line-height: 25px;
+    line-height: 30px;
 }
 
 .footer-first-left-instagram {
@@ -673,6 +671,12 @@ body {
     font-size: 18px;
     padding-left: 5px;
     font-weight: 200;
+    transition: 0.3s;
+    
+}
+
+.footer-first-left-instagram a:hover {
+    color: var(--gold);
     
 }
 
@@ -697,8 +701,14 @@ body {
     font-size: 18px;
     padding-left: 5px;
     font-weight: 200;
+    transition: 0.3s;
     
 }
+
+.footer-first-left-facebook a:hover {
+    color: var(--gold);
+}
+
 
 .footer-first-left-facebook svg {
     display: flex;
@@ -721,8 +731,14 @@ body {
     font-size: 18px;
     padding-left: 5px;
     font-weight: 200;
+    transition: 0.3s;
     
 }
+
+.footer-first-left-website a:hover {
+    color: var(--gold);
+}
+
 
 .footer-first-left-website svg {
     display: flex;
@@ -735,7 +751,7 @@ body {
     flex-direction: column;
     grid-column: 12;
     grid-row: 1;
-    line-height: 25px;
+    line-height: 30px;
     
 }
 
@@ -746,7 +762,13 @@ body {
     color: var(--cream);
     font-size: 18px;
     font-weight: 200;
+    transition: 0.3s;
 }
+
+.footer-first-right a:hover {
+    color: var(--gold);
+}
+
 
 .footer-second {
     display: grid;
@@ -865,7 +887,7 @@ body {
     }
 
     .hero {
-        width: calc(100% - 20px);
+        width: calc(100% - 40px);
         justify-self: center;
     }
 
@@ -951,7 +973,7 @@ body {
 
 
     .main-content {
-        width: calc(100% - 20px);
+        width: calc(100% - 40px);
         
     }
 
@@ -982,7 +1004,7 @@ body {
 
 
     .secondary-content {
-        width: calc(100% - 20px);
+        width: calc(100% - 40px);
         
     }
 
@@ -998,6 +1020,7 @@ body {
 
 
 
+
     
     /* footer section */
 
@@ -1007,7 +1030,7 @@ body {
     }
 
     .footer {
-        width: calc(100% - 20px);
+        width: calc(100% - 40px);
         
     }
 
