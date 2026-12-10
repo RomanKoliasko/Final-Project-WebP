@@ -193,6 +193,8 @@ body {
     grid-row: 1 / span 2;
     position:relative;
     padding-top: 50px;
+    border-radius: 15px;
+    
 }
 
 .hero-video video {
@@ -201,7 +203,7 @@ body {
     position: absolute;
     border: 0;
     border-radius: 15px;
-    
+    object-fit: cover;
 }
 
 
