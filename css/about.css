@@ -237,7 +237,7 @@ html {
 }
 
 .community-text {
-    grid-column: 7 / span 4;
+    grid-column: 7 / span 6;
 }
 
 .community-text h2 {
@@ -255,14 +255,14 @@ html {
 }
 
 .community-line {
-    width: 110px;
+    width: 250px;
     height: 3px;
     background-color: var(--cream);
     margin-bottom: 15px;
 }
 
 .community-button {
-    grid-column: 11 / span 2;
+    display: inline-block;
     background-color: var(--gold);
     color: var(--dark-green);
     border: 1px solid var(--dark-green);
@@ -272,9 +272,10 @@ html {
     text-align: center;
     font-size: 16px;
     font-weight: 500;
-    align-self: start;
     margin-top: 60px;
     box-shadow: 2px 3px 4px #00000040;
+    margin-left: 130px;
+   
 
     
 }
@@ -332,7 +333,7 @@ html {
 }
 
 .footer-links {
-    grid-column: 11 / span 2;
+    grid-column: 12 / span 2;
 }
 
 .footer-social,
