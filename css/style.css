@@ -1027,70 +1027,88 @@ body {
 
 
     
-    /* footer section */
+    /* Footer section */
+
+.footer-section {
+    height: auto;
+    padding: 20px 0 0;
+}
+
+.footer {
+    width: calc(100% - 40px);
+}
 
 
-    .footer-section {
-        height: auto;
-    }
+/* First footer */
 
-    .footer {
-        width: calc(100% - 40px);
-        
-    }
+.footer-first {
+    height: auto;
+    margin-top: 0;
+    padding: 20px 0;
+}
 
-    .footer-first-right {
-        grid-column: 11 / span 2;
-        justify-self: right;
-    }
+.footer-first-left {
+    grid-column: 1 / span 6;
+}
 
-
-    /* second footer */
-
-
-
-    .footer-second {
-        grid-column: 1 / span 12;
-        grid-row: 2;
-        margin-top: 15px;
-    }
-
-    .footer-second-left {
-        grid-column: 1 / span 5;
-        
-    }
-
-    .footer-second-button {
-        grid-column: 12;
-        
-    }
-
-    .footer-second-button button {
-        justify-self: right;
-    }
-
-        
-    
-    /* third footer */
+.footer-first-right {
+    grid-column: 7 / span 6;
+    justify-self: end;
+}
 
 
-    .footer-third {
-        grid-column: 1 / span 12;
-        grid-row: 3;
-    }
+/* Second footer */
 
-    .footer-third-text {
-        grid-column: 1 / span 5;
-        
-    }
+.footer-second {
+    grid-column: 1 / span 12;
+    grid-row: 2;
+    height: auto;
+    margin-top: 0;
+    padding: 20px 0;
+}
+
+.footer-second-left {
+    grid-column: 1 / span 12;
+    grid-row: 1;
+}
+
+.footer-second-button {
+    grid-column: 1 / span 12;
+    grid-row: 2;
+    justify-self: start;
+    margin-top: 15px;
+}
+
+.footer-second-button button {
+    width: fit-content;
+    height: auto;
+    padding: 12px 20px;
+}
 
 
-    .footer-third img {
-        grid-column: 12;
-        
-    }
+/* Third footer */
 
+.footer-third {
+    grid-column: 1 / span 12;
+    grid-row: 3;
+    height: auto;
+    padding: 15px 0;
+}
 
+.footer-third-text {
+    grid-column: 1 / span 12;
+    grid-row: 1;
+    font-size: 14px;
+}
+
+.footer-third img {
+    grid-column: 1 / span 12;
+    grid-row: 2;
+    width: 150px;
+    height: auto;
+    justify-self: start;
+    margin-top: 15px;
+}
     
 
 
