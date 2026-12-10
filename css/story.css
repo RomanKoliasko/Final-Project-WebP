@@ -5,14 +5,14 @@
 
    /* ------- HERO -------- */
    .story-hero {
-    background-color: var(--dark-green);
+    background-color: var(--cream);
     color: var(--cream);
     padding: 192px 24px 48px;
     border-bottom: 10px solid var(--gold);
    }
 
    .story-hero .eyebrow {
-    color: var(--cream);
+    color: var(--dark-green);
     font-size: 24px;
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -20,7 +20,7 @@
    }
 
    .story-hero h1 {
-    color: var(--cream);
+    color: var(--dark-green);
     font-family: "Marcellus", serif;
     font-size: clamp(40px, 6vw, 60px);
     font-weight: 400;
@@ -29,6 +29,7 @@
    }
 
    .story-hero-text {
+    color: var(--dark-green);
     font-size: 24px;
     font-weight: 400;
     max-width: 45ch;
@@ -37,8 +38,8 @@
 
    /* ---------THE STORY -------- */
    .story-section {
-    background-color: var(--cream);
-    color: var(--dark-green);
+    background-color: var(--dark-green);
+    color: var(--cream);
     padding-top: 72px;
     padding-bottom: 48px;
    }
@@ -65,7 +66,7 @@
 
    /* --------- What to expect box --------- */
    .expect-box {
-    background-color: var(--light-green);
+    background-color: var(--cream);
     color: var(--dark-green);
     padding: 40px;
     border-radius: 8px;
@@ -75,7 +76,7 @@
    .expect-box h2 {
     font-family: "Marcellus", serif;
     font-size: 32px;
-    font-weight: 400;
+    font-weight: 700;
     margin: 0 0 24px;
    }
 
