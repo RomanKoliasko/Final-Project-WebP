@@ -8,7 +8,7 @@
     background-color: var(--dark-green);
     color: var(--cream);
     padding: 192px 24px 48px;
-    border-bottom: 4px solid var(--gold);
+    border-bottom: 10px solid var(--gold);
    }
 
    .story-hero .eyebrow {
