@@ -5,18 +5,73 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Robin Hood | Winter 2027</title>
     
-    <meta 
-        name="A Robin Hood theatre play"
-        content="Enjoy a theatre performance about Robin Hood's story for families and children all ages"
-    >
+    <!-- Open Graph: review card when the link is shared -->
+     
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Robin Hood | E.A.T. Skarntyden">
+    <meta property="og:title" content="Story &amp; Characters | Robin Hood Theatre | E.A.T. Skarntyden">
+    <meta property="og:description" content="A little presentation of the play, venue, date and where to get tickets.">
+    <meta property="og:image" content="https://GITHUB-KULLANICI-ADI.github.io/Final-Project-WebP/content/robin-hood.png">
+    <meta property="og:url" content="https://YOUR-SITE-ADDRESS/story.html">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Marcellus&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+    <meta name="A Robin Hood theatre play" content="Enjoy a theatre performance about Robin Hood's story for families and children all ages">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Marcellus&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+
+
+    <!-- JSON-LD: tells search engines what this page is -->
+
+     <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebPage",
+                "name": "Home | Robin Hood Theatre | E.A.T. Skarntyden",
+                "description": "A little presentation of the play, venue, date and where to get tickets.",
+                "url": "https://KULLANICI.github.io/Final-Project-WebP/story.html",
+                "inLanguage": "en"
+              },
+              {
+                "@type": "TheaterEvent",
+                "name": "Robin Hood",
+                "description": "A family play about courage, kindness and sharing in Sherwood Forest.",
+                "image": "https://KULLANICI.github.io/Final-Project-WebP/content/robin-hood.png",
+                "startDate": "2027-02-15T10:00:00+01:00",
+                "endDate": "2027-02-18T11:00:00+01:00",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "location": {
+                    "@type": "Place",
+                    "name": "Musikhuset Esbjerg",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Havnegade 18",
+                        "postalCode": "6700",
+                        "addressLocality": "Esbjerg",
+                        "addressCountry": "DK"
+                    }
+                },
+                "organizer": {
+                    "@type": "Organization",
+                    "name": "E.A.T. Skarntyden"
+                }
+              }           
+            ]
+        }
+        
+     </script>
 
 
 </head>
+
+
+
+
+
 <body>
     
     <div class="container">
@@ -29,7 +84,7 @@
 
                     <a href="index.html">
 
-                        <img src="content/Text_For_Web.svg" alt="Robin Hood">
+                        <img src="content/Text_For_Web.svg" alt="Robin Hood logo">
 
                     </a>
 
@@ -56,9 +111,9 @@
                         An adventure in Sherwood Forest
                     </h1>
 
-                    <h4 class="hero-subtitle">
+                    <h2 class="hero-subtitle">
                         Join Robin and his band of outlaws for a story about courage, kindness and sharing, made for the whole family.
-                    </h4>
+                    </h2>
 
                     <div class="hero-button">
                         <button class="get-tickets">
@@ -69,7 +124,11 @@
 
                     <div class="hero-video">
 
-                        <video src="content/Robinhoodteaser.mp4" autoplay muted playsinline loop></video>
+                        <video src="content/Robinhoodteaser.mp4" 
+                            autoplay muted playsinline loop
+                            aria-label="Teaser for Robin Hood theatre play">
+
+                        </video>
 
                     </div>
                 
@@ -228,34 +287,34 @@
             <div class="main-content">
 
                 <div class="main-content-title">
-                    <h2 class="main-content-headline">
+                    <h1 class="main-content-headline">
                         Everything you need to know
-                    </h2>
+                    </h1>
 
                 </div>
 
                 <div class="main-content-text-left">
-                    <h3 class="main-content-text-left-title">
+                    <h2 class="main-content-text-left-title">
                         Story & Characters
-                    </h3>
+                    </h2>
 
-                    <h4 class="main-content-text-left-subtitle">
+                    <h3 class="main-content-text-left-subtitle">
                         Find out what happens in Sherwood Forest <br>
                         and the characters.
-                    </h4>
+                    </h3>
 
                 </div>
 
 
                 <div class="main-content-text-right">
-                    <h3 class="main-content-text-right-title">
+                    <h2 class="main-content-text-right-title">
                         About Us
-                    </h3>
+                    </h2>
 
-                    <h4 class="main-content-text-right-subtitle">
+                    <h3 class="main-content-text-right-subtitle">
                         Meet the association creating the play and <br>
                         the people behind it.
-                    </h4>
+                    </h3>
 
                 </div>
 
@@ -279,13 +338,13 @@
 
                 <div class="secondary-content-title">
 
-                    <h2 class="secondary-content-headline">
+                    <h1 class="secondary-content-headline">
                         Plan your visit
-                    </h2>
+                    </h1>
 
-                    <h3 class="secondary-content-headline-two">
+                    <h2 class="secondary-content-headline-two">
                         Everything you need for a family theatre outing.
-                    </h3>
+                    </h2>
 
                 </div>
 
@@ -311,16 +370,16 @@
                             </span>
 
 
-                            <h3 class="secondary-content-text-left-title">
+                            <h2 class="secondary-content-text-left-title">
                                 Find the Venue
-                            </h3>
+                            </h2>
 
                         </div>
 
 
-                        <h4 class="secondary-content-text-left-subtitle">
+                        <h3 class="secondary-content-text-left-subtitle">
                             Plan your journey to Musikhuset Esbjerg.
-                        </h4>
+                        </h3>
 
 
                     </div>
@@ -349,17 +408,17 @@
                             </span>
 
 
-                            <h3 class="secondary-content-text-right-title">
+                            <h2 class="secondary-content-text-right-title">
                                 Before the Show
 
-                            </h3>
+                            </h2>
 
                         </div>
 
 
-                        <h4 class="secondary-content-text-right-subtitle">
+                        <h3 class="secondary-content-text-right-subtitle">
                             Check the performance details and arrive in good time.
-                        </h4>
+                        </h3>
 
 
                     </div>
