@@ -442,24 +442,34 @@ html {
     /* NAVIGATION */
 
     .navigation {
-        height: auto;
-        padding: 20px 0;
-        position: static;
-    }
+    position: static;
+    height: 135px;
+    padding: 0;
+}
 
-    .menu-container {
-        flex-direction: column;
-        gap: 20px;
-    }
+.menu-container {
+    width: 90%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
 
-    .nav-logo img {
-        height: 40px;
-    }
+.nav-logo img {
+    height: 45px;
+    width: auto;
+}
 
-    .menu-container ul {
-        gap: 20px;
-        padding: 0;
-    }
+.menu-container ul {
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-container a {
+    font-size: 16px;
+}
 
 
     /* ABOUT US HERO */
