@@ -785,7 +785,8 @@ body {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     grid-template-rows: auto;
-    width: var(--width-12col);
+    width: 100%;
+    grid-column: 1 / span 12;
     grid-row: 2;
     border-bottom: 1px solid var(--cream);
     height: 120px;
@@ -855,7 +856,8 @@ body {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     grid-template-rows: auto;
-    width: var(--width-12col);
+    width: 100%;
+    grid-column: 1 / span 12;
     grid-row: 3;
 }
 
