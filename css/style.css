@@ -889,7 +889,7 @@ body {
 
     .hero-section {
         height: auto;
-        padding-bottom: 40px;
+        padding-bottom:80px;
     }
 
     .hero {
@@ -919,6 +919,7 @@ body {
         grid-row: 3;
         display: flex;
         justify-content: center;
+        height: 40px;
         
     }
 
@@ -927,6 +928,10 @@ body {
         grid-row: 4;
         aspect-ratio: 16 / 9;
         
+    }
+
+    .hero-video video {
+        height: a;
     }
 
 
@@ -1114,8 +1119,6 @@ body {
     margin-top: 15px;
 }
     
-
-
 }
 
 
