@@ -581,10 +581,11 @@ html {
     }
 
     .community-button {
-        grid-column: 1 / span 12;
-        margin-top: 20px;
-        justify-self: start;
-    }
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+    text-align: center;
+}
 
 
     /* FOOTER */
