@@ -894,7 +894,7 @@ body {
 
     .hero {
         width: calc(100% - 40px);
-        justify-self: center;
+        margin: 0 auto;
         height: auto;
         min-height: 0;
     }
@@ -942,6 +942,7 @@ body {
         display: grid;
         grid-template-columns: repeat(12, 1fr);
         width: calc(100% - 80px);
+        height: auto;
         justify-self: center;
     }
 
