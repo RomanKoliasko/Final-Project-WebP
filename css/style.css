@@ -875,7 +875,8 @@ body {
 
 /* Responsive design for mobile */
 
-@media (width <= 768px) {
+
+@media (width <= 640px) {
     :root {
         --width-12col: 100%;
     }
@@ -965,7 +966,8 @@ body {
         grid-row: 1;
         justify-self: right;
         height: auto;
-        margin-top: -10px;
+        /* margin-top: -10px; */
+        padding-right: 15px;
     }
 
     .duration-info {
@@ -980,7 +982,7 @@ body {
         grid-row: 2;
         justify-self: right;
         height: auto;
-        margin-right: -13px;
+        
     }
 
 
@@ -1121,6 +1123,17 @@ body {
     margin-top: 15px;
 }
     
+}
+
+
+
+/* Responsive design for tablet */
+
+
+@media (max-width: 1024px) and (min-width: 640px) {
+
+
+
 }
 
 
