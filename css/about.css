@@ -438,45 +438,45 @@ html {
 
 /* MOBILE VERSION */
 
-@media screen and (max-width: 768px) {
+@media (width < 1024px) {
 
     /* NAVIGATION */
 
     .navigation {
-    position: static;
-    height: 135px;
-    padding: 0;
-}
+        position: static;
+        height: 135px;
+        padding: 0;
+    }
 
-.menu-container {
-    width: 90%;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-}
+    .menu-container {
+        width: 90%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
 
-.nav-logo img {
-    height: 45px;
-    width: auto;
-}
+    .nav-logo img {
+        height: 45px;
+        width: auto;
+    }
 
-.menu-container ul {
-    display: flex;
-    gap: 20px;
-    padding: 0;
-    margin: 0;
-}
+    .menu-container ul {
+        display: flex;
+        gap: 15px;
+        padding: 0;
+        margin: 0;
+    }
 
-.menu-container a {
-    font-size: 16px;
-}
+    .menu-container a {
+        font-size: 16px;
+    }
 
 
     /* ABOUT US HERO */
 
     .about-hero {
-        padding: 40px 20px ;
+        padding: 40px 20px;
     }
 
     .about-text {
@@ -503,10 +503,7 @@ html {
         padding: 40px 20px;
     }
 
-    .mission-text-left {
-        grid-column: 1 / span 12;
-    }
-
+    .mission-text-left,
     .mission-text-right {
         grid-column: 1 / span 12;
     }
@@ -535,7 +532,7 @@ html {
     }
 
     .activities-container h2 {
-        font-size: 35px;
+        font-size: 32px;
     }
 
     .activity-card {
@@ -581,16 +578,16 @@ html {
     }
 
     .community-button {
-        grid-column: 1 / span 12;
-        margin-top: 20px;
-        justify-self: start;
+        display: block;
+        width: fit-content;
+        margin: 20px auto 0;
     }
 
 
     /* FOOTER */
 
     .about-footer-section {
-        padding: 20px;
+        padding: 20px 20px 0;
     }
 
     .footer-social {
@@ -610,10 +607,12 @@ html {
         grid-column: 1 / span 12;
         justify-self: start;
         margin-top: 10px;
+        padding: 12px 20px;
     }
 
     .footer-copyright {
         grid-column: 1 / span 12;
+        font-size: 14px;
     }
 
     .footer-logo {
