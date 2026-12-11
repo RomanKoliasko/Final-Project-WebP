@@ -965,7 +965,7 @@ body {
         grid-row: 1;
         justify-self: right;
         height: auto;
-        margin-top: 15px;
+        margin-top: -10px;
     }
 
     .duration-info {
@@ -980,6 +980,7 @@ body {
         grid-row: 2;
         justify-self: right;
         height: auto;
+        margin-right: -13px;
     }
 
 
