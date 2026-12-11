@@ -214,7 +214,7 @@
     }
 
     /* Font size same as the About page on phones */
-    .stroy-hero h1 { font-size: 40px; }
+    .story-hero h1 { font-size: 40px; }
     .story-hero-text { font-size: 18px; }
     .story-section > h2,
     .characters-section > h2 { font-size: 32px; }
