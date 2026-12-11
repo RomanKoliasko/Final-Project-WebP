@@ -888,14 +888,15 @@ body {
 
 
     .hero-section {
-        height: 1050px;
-        
-
+        height: auto;
+        padding-bottom: 40px;
     }
 
     .hero {
         width: calc(100% - 40px);
         justify-self: center;
+        height: auto;
+        min-height: 0;
     }
 
     .hero-title {
@@ -909,7 +910,8 @@ body {
         grid-column: 1 / span 12;
         grid-row: 2;
         text-align: center;
-        height: 120px;
+        height: auto;
+        padding-bottom: 20px;
     }
 
     .hero-button {
@@ -932,13 +934,13 @@ body {
 
 
     .info-section {
-        height: 230px;
+        height: auto;
+        padding: 20px 0;
     }
 
     .hero-info {
         display: grid;
         grid-template-columns: repeat(12, 1fr);
-        grid-template-rows: 2;
         width: calc(100% - 80px);
         justify-self: center;
     }
@@ -947,32 +949,31 @@ body {
         grid-column: 1 / span 6;
         grid-row: 1;
         justify-self:left;
-        height: 100px;
+        height: auto;
         margin-top: 15px;
     }
     
 
     .place-info {
-        grid-column: 6 / span 7;
+        grid-column: 7 / span 6;
         grid-row: 1;
         justify-self: right;
-        margin-right: 17px;
-        height: 100px;
+        height: auto;
         margin-top: 15px;
     }
 
     .duration-info {
-        grid-column: 1 / span 5;
+        grid-column: 1 / span 6;
         grid-row: 2;
         justify-self: left;
-        height: 100px;
+        height: auto;
     }
 
     .age-info {
-        grid-column: 6 / span 7;
+        grid-column: 7 / span 6;
         grid-row: 2;
         justify-self: right;
-        height: 100px;
+        height: auto;
     }
 
 
