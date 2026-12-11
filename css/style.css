@@ -2,7 +2,6 @@
     /* Dimensions */ 
     --width-full: 100%;
     --width-12col: 1200px;
-    --width-12col: min(1200px, 100%);
 
     /* Grid settings */
     --grid-gap: 10px;
@@ -60,7 +59,6 @@ body {
     position: absolute;
     top: 0;
     
-    
 }
 
 .navigation.fixed {
@@ -69,8 +67,7 @@ body {
 }
 
 .menu-container {
-    width: 100%;
-    max-width: var(--width-12col);
+    width: var(--width-12col);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -785,8 +782,7 @@ body {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     grid-template-rows: auto;
-    width: 100%;
-    grid-column: 1 / span 12;
+    width: var(--width-12col);
     grid-row: 2;
     border-bottom: 1px solid var(--cream);
     height: 120px;
@@ -856,8 +852,7 @@ body {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     grid-template-rows: auto;
-    width: 100%;
-    grid-column: 1 / span 12;
+    width: var(--width-12col);
     grid-row: 3;
 }
 
@@ -880,27 +875,22 @@ body {
 
 /* Responsive design for mobile */
 
-@media (width <= 1024px) {
 
+@media (width <= 640px) {
     :root {
         --width-12col: 100%;
     }
 
-    .navigation {
-        width: 100%;
-        position: static;
-    }
 
-    .menu-container {
-        width: 90%;
-    }
 
 
     /* hero section */
 
+
+
     .hero-section {
         height: auto;
-        padding-bottom: 80px;
+        padding-bottom:80px;
     }
 
     .hero {
@@ -914,6 +904,7 @@ body {
         grid-column: 1 / span 12;
         grid-row: 1;
         text-align: center;
+        
     }
 
     .hero-subtitle {
@@ -930,21 +921,23 @@ body {
         display: flex;
         justify-content: center;
         height: 40px;
+        
     }
 
     .hero-video {
         grid-column: 1 / span 12;
         grid-row: 4;
         aspect-ratio: 16 / 9;
+        
     }
 
     .hero-video video {
-        width: 100%;
-        height: auto;
+        height: a;
     }
 
 
     /* hero info */
+
 
     .info-section {
         height: auto;
@@ -962,16 +955,18 @@ body {
     .date-info {
         grid-column: 1 / span 6;
         grid-row: 1;
-        justify-self: left;
+        justify-self:left;
         height: auto;
         margin-top: 15px;
     }
+    
 
     .place-info {
         grid-column: 7 / span 6;
         grid-row: 1;
         justify-self: right;
         height: auto;
+        /* margin-top: -10px; */
         padding-right: 15px;
     }
 
@@ -987,13 +982,16 @@ body {
         grid-row: 2;
         justify-self: right;
         height: auto;
+        
     }
 
 
     /* main content section */
 
+
     .main-content {
         width: calc(100% - 40px);
+        
     }
 
     .main-content-title {
@@ -1002,11 +1000,13 @@ body {
         grid-row: 1;
     }
 
+
     .main-content-text-left {
         text-align: center;
         grid-column: 1 / span 6;
         grid-row: 2;
         padding-right: 18px;
+        
     }
 
     .main-content-text-right {
@@ -1014,18 +1014,16 @@ body {
         grid-column: 7 / span 6;
         grid-row: 2;
         padding-left: 15px;
-        line-break: auto;
+        line-break:auto;
     }
 
+    
+    /* main content section */
 
-    /* secondary content section */
-
-    .secondary-content-section {
-        height: auto;
-    }
 
     .secondary-content {
         width: calc(100% - 40px);
+        
     }
 
     .secondary-content-title {
@@ -1038,101 +1036,105 @@ body {
         justify-self: center;
     }
 
-    .secondary-content-text {
-        height: auto;
-    }
-
-    .secondary-content-button {
-        height: auto;
-    }
 
 
+
+    
     /* Footer section */
 
-    .footer-section {
-        height: auto;
-        padding: 20px 0 0;
-    }
+.footer-section {
+    height: auto;
+    padding: 20px 0 0;
+}
 
-    .footer {
-        width: calc(100% - 40px);
-    }
-
-
-    /* First footer */
-
-    .footer-first {
-        height: auto;
-        margin-top: 0;
-        padding: 20px 0;
-    }
-
-    .footer-first-left {
-        grid-column: 1 / span 6;
-    }
-
-    .footer-first-right {
-        grid-column: 7 / span 6;
-        justify-self: end;
-    }
-
-
-    /* Second footer */
-
-    .footer-second {
-        grid-column: 1 / span 12;
-        grid-row: 2;
-        height: auto;
-        margin-top: 0;
-        padding: 20px 0;
-    }
-
-    .footer-second-left {
-        grid-column: 1 / span 12;
-        grid-row: 1;
-    }
-
-    .footer-second-button {
-        grid-column: 1 / span 12;
-        grid-row: 2;
-        justify-self: start;
-        margin-top: 15px;
-    }
-
-    .footer-second-button button {
-        width: fit-content;
-        height: auto;
-        padding: 12px 20px;
-    }
-
-
-    /* Third footer */
-
-    .footer-third {
-        grid-column: 1 / span 12;
-        grid-row: 3;
-        height: auto;
-        padding: 15px 0;
-    }
-
-    .footer-third-text {
-        grid-column: 1 / span 12;
-        grid-row: 1;
-        font-size: 14px;
-    }
-
-    .footer-third img {
-        grid-column: 1 / span 12;
-        grid-row: 2;
-        width: 150px;
-        height: auto;
-        justify-self: start;
-        margin-top: 15px;
-    }
-
+.footer {
+    width: calc(100% - 40px);
 }
 
 
+/* First footer */
+
+.footer-first {
+    height: auto;
+    margin-top: 0;
+    padding: 20px 0;
+}
+
+.footer-first-left {
+    grid-column: 1 / span 6;
+}
+
+.footer-first-right {
+    grid-column: 7 / span 6;
+    justify-self: end;
+}
+
+
+/* Second footer */
+
+.footer-second {
+    grid-column: 1 / span 12;
+    grid-row: 2;
+    height: auto;
+    margin-top: 0;
+    padding: 20px 0;
+}
+
+.footer-second-left {
+    grid-column: 1 / span 12;
+    grid-row: 1;
+}
+
+.footer-second-button {
+    grid-column: 1 / span 12;
+    grid-row: 2;
+    justify-self: start;
+    margin-top: 15px;
+}
+
+.footer-second-button button {
+    width: fit-content;
+    height: auto;
+    padding: 12px 20px;
+}
+
+
+/* Third footer */
+
+.footer-third {
+    grid-column: 1 / span 12;
+    grid-row: 3;
+    height: auto;
+    padding: 15px 0;
+}
+
+.footer-third-text {
+    grid-column: 1 / span 12;
+    grid-row: 1;
+    font-size: 14px;
+}
+
+.footer-third img {
+    grid-column: 1 / span 12;
+    grid-row: 2;
+    width: 150px;
+    height: auto;
+    justify-self: start;
+    margin-top: 15px;
+}
+    
+}
+
+
+
+/* Responsive design for tablet */
+
+
+@media (max-width: 1024px) and (min-width: 640px) {
+
+
+
+}
 
 
 
