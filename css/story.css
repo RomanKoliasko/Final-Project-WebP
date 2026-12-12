@@ -197,7 +197,7 @@
    }
 
    /* Phone */
-   @media (max-width: 600px) {
+   @media (max-width: 640px) {
 
     /* Same side space as the other pages */
     .story-hero, 
