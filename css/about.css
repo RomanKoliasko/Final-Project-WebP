@@ -1,49 +1,3 @@
-html {
-    scrollbar-gutter: stable;
-}
-
-
-/*NAVBAR*/
-
-.navigation {
-    width: var(--width-full);
-    height: 135px;
-    background-color: var(--dark-green);
-    display: flex;
-    justify-content: center;
-}
-
-.menu-container {
-    width: 90%;
-    max-width: var(--width-12col);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.nav-logo img{
-    width: auto;
-    height: 50px;
-    display: block;
-}
-
-.menu-container ul {
-    display: flex;
-    gap: 20px;
-    list-style: none;
-}
-
-.menu-container a {
-    color: var(--cream);
-    text-underline-offset: 4px;
-    white-space: nowrap;
-}
-
-.menu-container a:hover {
-    color: var(--gold);
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-}
 
 
 
@@ -440,37 +394,7 @@ html {
 
 @media screen and (max-width: 768px) {
 
-    /* NAVIGATION */
-
-    .navigation {
-    position: static;
-    height: 135px;
-    padding: 0;
-}
-
-.menu-container {
-    width: 90%;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-}
-
-.nav-logo img {
-    height: 45px;
-    width: auto;
-}
-
-.menu-container ul {
-    display: flex;
-    gap: 20px;
-    padding: 0;
-    margin: 0;
-}
-
-.menu-container a {
-    font-size: 16px;
-}
+   
 
 
     /* ABOUT US HERO */
