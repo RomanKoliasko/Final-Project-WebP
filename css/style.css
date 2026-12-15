@@ -872,6 +872,11 @@ body {
 
 
 
+
+
+
+
+
 /* Responsive design for tablet */
 
 
@@ -1489,6 +1494,41 @@ body {
 
 
 
+/* Responsive desktop adjustments */
+
+@media (1024px < width < 1240px) {
+
+    .menu-container,
+    .hero-container,
+    .hero-info,
+    .main-content,
+    .secondary-content,
+    .footer {
+        width: calc(100% - 40px);
+        max-width: var(--width-12col);
+    }
+
+    .container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .secondary-content-text {
+        width: 100%;
+    }
+
+    .footer-second,
+    .footer-third {
+        width: 100%;
+        grid-column: 1 / span 12;
+    }
+
+    .footer-second-button,
+    .footer-third img {
+        grid-column: 11 / span 2;
+        justify-self: end;
+    }
+
+}
 
 
 
